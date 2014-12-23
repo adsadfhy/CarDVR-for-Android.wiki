@@ -1,5 +1,4 @@
 ```
-                                // Unlock the camera object before passing it to media recorder.
 				mCamera.unlock();
 				mMediaRecorder.setCamera(mCamera);
 				mMediaRecorder.setVideoSource(MediaRecorder.VideoSource.CAMERA);
@@ -24,9 +23,11 @@
 				mMediaRecorder.setOutputFile(videoFile.getPath());
 ```
 				mMediaRecorder.setVideoSize(960, 720);
+
+**You have to setVideoSize to the size that your phone supports!**
+
 ```
 				mMediaRecorder.setVideoFrameRate(videoFramesPerSecond);
 				mMediaRecorder.setPreviewDisplay(mSurfaceHolder.getSurface());
 				mMediaRecorder.setMaxDuration(maxDurationInMs);
 ```
-hello
