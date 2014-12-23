@@ -19,4 +19,4 @@ Android won't update its media database if you save or delete a video file on sd
 The other way is 
 `sendBroadcast(new Intent(Intent.ACTION_MEDIA_MOUNTED, Uri.parse("file://"    
           + Environment.getExternalStorageDirectory()))); `,
-But we can't use this method anymore after Android 4.4.
+but we can't use this method anymore after Android 4.4.
