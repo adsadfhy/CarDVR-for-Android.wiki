@@ -28,3 +28,4 @@
 				mMediaRecorder.setPreviewDisplay(mSurfaceHolder.getSurface());
 				mMediaRecorder.setMaxDuration(maxDurationInMs);
 ```
+hello
