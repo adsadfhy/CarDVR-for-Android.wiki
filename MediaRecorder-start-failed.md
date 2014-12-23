@@ -1,5 +1,5 @@
 ```
-// Unlock the camera object before passing it to media recorder.
+                                // Unlock the camera object before passing it to media recorder.
 				mCamera.unlock();
 				mMediaRecorder.setCamera(mCamera);
 				mMediaRecorder.setVideoSource(MediaRecorder.VideoSource.CAMERA);
@@ -23,7 +23,7 @@
 						+ System.currentTimeMillis() + ".3gp");
 				mMediaRecorder.setOutputFile(videoFile.getPath());
 
-				mMediaRecorder.setVideoSize(960, 720);
+				**mMediaRecorder.setVideoSize(960, 720);**
 				mMediaRecorder.setVideoFrameRate(videoFramesPerSecond);
 				mMediaRecorder.setPreviewDisplay(mSurfaceHolder.getSurface());
 				mMediaRecorder.setMaxDuration(maxDurationInMs);
