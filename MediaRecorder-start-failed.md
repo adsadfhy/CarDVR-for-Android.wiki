@@ -22,11 +22,10 @@
 						+ System.currentTimeMillis() + ".3gp");
 				mMediaRecorder.setOutputFile(videoFile.getPath());
 ```
-				mMediaRecorder.setVideoSize(960, 720);
 
 **You have to setVideoSize to the size that your phone supports!**
-
 ```
+				mMediaRecorder.setVideoSize(960, 720);
 				mMediaRecorder.setVideoFrameRate(videoFramesPerSecond);
 				mMediaRecorder.setPreviewDisplay(mSurfaceHolder.getSurface());
 				mMediaRecorder.setMaxDuration(maxDurationInMs);
