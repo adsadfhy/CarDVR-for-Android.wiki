@@ -1,5 +1,5 @@
 Android won't update its media database if you save or delete a video file on sdcard, you have to use some code to update it. If you don't do this, you can't get information of videos you just saved by using query.
-```c#
+```
 	public void updateGallery(String filename)
 	{
 		MediaScannerConnection.scanFile(this, new String[] { filename }, null,
