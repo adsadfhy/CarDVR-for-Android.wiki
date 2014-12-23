@@ -1,4 +1,4 @@
-```
+```c#
 				mCamera.unlock();
 				mMediaRecorder.setCamera(mCamera);
 				mMediaRecorder.setVideoSource(MediaRecorder.VideoSource.CAMERA);
