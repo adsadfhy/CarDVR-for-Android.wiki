@@ -24,6 +24,7 @@
 ```
 
 **You have to setVideoSize to the size that your phone supports!**
+I get the size (960,720) from errors and don't know how to get this size by code.
 ```
 				mMediaRecorder.setVideoSize(960, 720);
 				mMediaRecorder.setVideoFrameRate(videoFramesPerSecond);
