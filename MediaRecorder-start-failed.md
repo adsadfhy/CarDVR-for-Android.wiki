@@ -4,10 +4,6 @@
 > 					mMediaRecorder = new MediaRecorder();
 > 				else
 > 					mMediaRecorder.reset();
-
-> //				Parameters parameters = mCamera.getParameters();
-> //				List<Size> sizes = parameters.getSupportedVideoSizes();
-
 > 				// Unlock the camera object before passing it to media recorder.
 > 				mCamera.unlock();
 > 				mMediaRecorder.setCamera(mCamera);
