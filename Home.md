@@ -1,5 +1,5 @@
 ### Welcome to my project CarDVR
-This is my "Hello World" Android project, which is used to record video while you're driving a car.Each video's duration will be limited to 3 minites, old videos which are useless will be deleted automatically for saving SDCard space. 
+This is my "Hello World" Android project, which is used to record video while you're driving a car.Each video's duration will be limited to 3 minutes, old videos which are useless will be deleted automatically for saving SDCard space. 
 
 ### This is just a beginning
 This project contains two activities now, one is for recording video, the other is a list view of saved videos, main complete features are listed as below:
